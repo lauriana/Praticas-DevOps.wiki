@@ -6,3 +6,5 @@ Compreender os conceitos de DevOps e sua importância no gerenciamento de projet
 Definição de DevOps e seus benefícios.
 
 Principais Pilares: cultura, automação, métricas e compartilhamento.
+
+Recursos:
