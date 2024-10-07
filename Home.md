@@ -36,46 +36,43 @@ Fases do Projeto:
    • Configurar o Azure DevOps para executar testes automatizados de interface.
    • Automatizar o deploy da aplicação PHP em ambientes de desenvolvimento, teste e produção.
 
-5.	Segurança e DevSecOps:
-	•	Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
-	•	Analisar vulnerabilidades em bibliotecas e componentes usados pela aplicação.
+5. Segurança e DevSecOps:
+   • Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
+   • Analisar vulnerabilidades em bibliotecas e componentes usados pela aplicação.
 	
-6.	Monitoramento e Logs:
-	•	Monitorar o funcionamento da aplicação com o **Azure Monitor** e gerar relatórios de desempenho.
-	•	Implementar logs centralizados para rastreamento de falhas e auditoria de segurança.
+6. Monitoramento e Logs:
+   • Monitorar o funcionamento da aplicação com o **Azure Monitor** e gerar relatórios de desempenho.
+   • Implementar logs centralizados para rastreamento de falhas e auditoria de segurança.
 	
-7.	Governança e Gestão de Projetos:
-	•	Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
-	•	Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
+7. Governança e Gestão de Projetos:
+   • Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
+   • Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
 
-8.	Documentação e Treinamento:
-	•	Documentar os cenários de testes automatizados de interface e os resultados gerados nos pipelines.
-	•	Oferecer treinamentos para a equipe de desenvolvimento e stakeholders sobre a automação de testes de interface e o uso do pipeline CI/CD.
+8. Documentação e Treinamento:
+   • Documentar os cenários de testes automatizados de interface e os resultados gerados nos pipelines.
+   • Oferecer treinamentos para a equipe de desenvolvimento e stakeholders sobre a automação de testes de interface e o uso do pipeline CI/CD.
 
 Tecnologias e Ferramentas Utilizadas:
-
-	•	Azure DevOps: Para gerenciamento do projeto, CI/CD e execução dos testes automatizados.
-	•	GitHub: Como repositório do código-fonte.
-	•	PHP: Desenvolvimento da aplicação web.
-	•	Selenium: Ferramenta para testes automatizados de interface.
-	•	Docker (opcional): Para padronizar o ambiente de execução da aplicação e facilitar o deploy.
-	•	SonarQube: Para análise de qualidade e segurança do código.
-	•	Azure App Service: Hospedagem da aplicação PHP no Azure.
+• Azure DevOps: Para gerenciamento do projeto, CI/CD e execução dos testes automatizados.
+• GitHub: Como repositório do código-fonte.
+• PHP: Desenvolvimento da aplicação web.
+• Selenium: Ferramenta para testes automatizados de interface.
+• Docker (opcional): Para padronizar o ambiente de execução da aplicação e facilitar o deploy.
+• SonarQube: Para análise de qualidade e segurança do código.
+• Azure App Service: Hospedagem da aplicação PHP no Azure.
 
 Produtos Finais:
-
-	•	Pipeline CI/CD no Azure DevOps, incluindo execução automatizada de testes unitários, de integração e de interface.
-	•	Relatórios de teste detalhados no Azure DevOps.
-	•	Sistema monitorado e com logs centralizados para auditoria e análise de desempenho.
+• Pipeline CI/CD no Azure DevOps, incluindo execução automatizada de testes unitários, de integração e de interface.
+• Relatórios de teste detalhados no Azure DevOps.
+• Sistema monitorado e com logs centralizados para auditoria e análise de desempenho.
 
 Critérios de Avaliação:
+• Cobertura de testes automatizados (unitários, de integração e de interface).	
+• Performance e usabilidade da interface, garantindo que o sistema seja intuitivo para os usuários.
+• Conformidade com padrões de segurança e práticas de DevSecOps.
+• Eficiência do pipeline CI/CD com testes automatizados executados sem falhas.
 
-	•	Cobertura de testes automatizados (unitários, de integração e de interface).
-	•	Performance e usabilidade da interface, garantindo que o sistema seja intuitivo para os usuários.
-	•	Conformidade com padrões de segurança e práticas de DevSecOps.
-	•	Eficiência do pipeline CI/CD com testes automatizados executados sem falhas.
-
-Incorporar os testes automatizados de interface não apenas garante a qualidade da experiência do usuário, mas também traz mais robustez ao processo de entrega contínua, reduzindo o risco de problemas visuais e de usabilidade na aplicação final.
+A incorporação de testes automatizados de interface não apenas garante a qualidade da experiência do usuário, mas também traz mais robustez ao processo de entrega contínua, reduzindo o risco de problemas visuais e de usabilidade na aplicação final.
 
 
 
