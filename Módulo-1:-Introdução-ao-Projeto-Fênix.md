@@ -1,6 +1,14 @@
 
 Leitura e discussão dos capítulos 1 e 2 do livro *O Projeto Fênix* de Gene Kim, Kevin Behr e George Spafford:
 
+Compreender os conceitos de DevOps e sua importância no gerenciamento de projetos de TI.
+
+Definição de DevOps e seus benefícios.
+
+Principais Pilares: cultura, automação, métricas e compartilhamento.
+
+Recursos:
+
 ### Atividade: "Identificação de Problemas e Propostas de Soluções" 
 Duração: 60 minutos
  
