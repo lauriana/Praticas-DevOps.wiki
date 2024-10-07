@@ -20,8 +20,8 @@ Fases do Projeto:
    * Definir as ferramentas e frameworks de testes de interface a serem utilizados.
 	
 2. Desenvolvimento da Aplicação PHP:
-   • Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
-   • Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
+   * Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
+   * Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
 3. Automatização de Testes de Interface:
    • Utilizar a ferramenta Selenium para criar testes automatizados de interface (UI).
