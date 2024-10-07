@@ -35,15 +35,15 @@ Fases do Projeto:
    * Configurar o Azure DevOps para executar testes automatizados de interface.
    * Automatizar o deploy da aplicação PHP em ambientes de desenvolvimento, teste e produção.
 
-5. Segurança e DevSecOps:
+5. Segurança e DevSecOps: **(Kaique/Marcelo)**
    * Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
    * Analisar vulnerabilidades em bibliotecas e componentes usados pela aplicação.
 	
-6. Monitoramento e Logs:
+6. Monitoramento e Logs: **(Kaique/Marcelo)**
    * Monitorar o funcionamento da aplicação com o **Azure Monitor** e gerar relatórios de desempenho.
    * Implementar logs centralizados para rastreamento de falhas e auditoria de segurança.
 	
-7. Governança e Gestão de Projetos:
+7. Governança e Gestão de Projetos: **(Kaique/Marcelo)**
    * Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
    * Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
 
