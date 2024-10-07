@@ -30,27 +30,27 @@ Fases do Projeto:
    * Configurar pipelines para que os testes de interface sejam executados automaticamente após cada build ou integração de código no repositório GitHub.
    * Criar testes funcionais e de usabilidade que simulam interações dos usuários, como a navegação pelos menus e o preenchimento de formulários.
 	
-4. Configuração do Pipeline CI/CD no Azure DevOps:
+4. Configuração do Pipeline CI/CD no Azure DevOps: **(Duda/Luis)**
    * Configurar pipelines para execução de builds automáticos da aplicação PHP.
    * Executar testes de unidade e integração a cada commit no GitHub.
    * Configurar o Azure DevOps para executar testes automatizados de interface.
    * Automatizar o deploy da aplicação PHP em ambientes de desenvolvimento, teste e produção.
 
 5. Segurança e DevSecOps:
-   • Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
-   • Analisar vulnerabilidades em bibliotecas e componentes usados pela aplicação.
+   * Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
+   * Analisar vulnerabilidades em bibliotecas e componentes usados pela aplicação.
 	
 6. Monitoramento e Logs:
-   • Monitorar o funcionamento da aplicação com o **Azure Monitor** e gerar relatórios de desempenho.
-   • Implementar logs centralizados para rastreamento de falhas e auditoria de segurança.
+   * Monitorar o funcionamento da aplicação com o **Azure Monitor** e gerar relatórios de desempenho.
+   * Implementar logs centralizados para rastreamento de falhas e auditoria de segurança.
 	
 7. Governança e Gestão de Projetos:
-   • Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
-   • Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
+   * Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
+   * Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
 
 8. Documentação e Treinamento:
-   • Documentar os cenários de testes automatizados de interface e os resultados gerados nos pipelines.
-   • Oferecer treinamentos para a equipe de desenvolvimento e stakeholders sobre a automação de testes de interface e o uso do pipeline CI/CD.
+   * Documentar os cenários de testes automatizados de interface e os resultados gerados nos pipelines.
+   * Oferecer treinamentos para a equipe de desenvolvimento e stakeholders sobre a automação de testes de interface e o uso do pipeline CI/CD.
 
 Tecnologias e Ferramentas Utilizadas:
 • Azure DevOps: Para gerenciamento do projeto, CI/CD e execução dos testes automatizados.
