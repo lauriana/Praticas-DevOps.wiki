@@ -16,8 +16,8 @@ Disciplinas Envolvidas:
 Fases do Projeto:
 
 1. Planejamento e Análise de Requisitos:
-   • Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
-   • Definir as ferramentas e frameworks de testes de interface a serem utilizados.
+   * Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
+   * Definir as ferramentas e frameworks de testes de interface a serem utilizados.
 	
 2. Desenvolvimento da Aplicação PHP:
    • Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
