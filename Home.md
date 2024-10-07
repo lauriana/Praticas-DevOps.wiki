@@ -23,7 +23,7 @@ Fases do Projeto:
    * Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
    * Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
-3. Automatização de Testes de Interface: # (Pablo)
+3. Automatização de Testes de Interface:  **(Pablo)**
    * Utilizar a ferramenta Selenium para criar testes automatizados de interface (UI).
    * Definir cenários de teste para verificar o funcionamento correto da interface (ex: login, registro de atrasos, visualização de relatórios, etc.).
    * Integrar os testes automatizados no pipeline CI/CD do Azure DevOps.
