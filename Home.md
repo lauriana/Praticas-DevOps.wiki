@@ -19,7 +19,7 @@ Fases do Projeto:
    * Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
    * Definir as ferramentas e frameworks de testes de interface a serem utilizados.
 	
-2. Desenvolvimento da Aplicação PHP:
+2. Desenvolvimento da Aplicação PHP: (Aline)
    * Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
    * Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
