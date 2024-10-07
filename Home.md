@@ -2,9 +2,9 @@ Bem Vindos ao Projeto de Extensão **Implementação de Praticas DevOps: uma jor
 
 A aplicação escolhida para ser objeto deste estudo é uma ferramenta em PHP de controle de atrasos e liberações antecipadas de estudantes, em desenvolvimento como trabalho de conclusão de curso do ensino médio integrado em informática do IFPR Pinhais, pelos alunos Lucas Garzuze Cordeiro, Pietro F. A. Sotile e Victor Marcharete, no ano de 2024.
 
-Este estudo automatizará o pipeline de CI/CD utilizando o Azure DevOps, integrando testes automatizados de interface com o objetivo de garantir a qualidade da aplicação web desenvolvida em PHP. O repositório do código esta no GitHub [SEPAIS](https://github.com/lauriana/SEPAIS): ferramenta de comunicação escolar abrangente.
+Este estudo demonstra como automatizar o pipeline de CI/CD utilizando o Azure DevOps, integrando testes automatizados de interface com o objetivo de garantir a qualidade da aplicação web desenvolvida em PHP. O repositório do código esta no GitHub [SEPAIS](https://github.com/lauriana/SEPAIS): ferramenta de comunicação escolar abrangente.
 
-Disciplinas Envolvidas:
+Áreas ou disciplinas envolvidas:
 
 1. Gestão de TI: Gerenciamento dos recursos e processos de TI para garantir a entrega eficiente do projeto.
 2. Engenharia de Software: Melhorias no desenvolvimento da aplicação em PHP e integração dos testes automatizados, incluindo testes de unidade e interface.
@@ -23,7 +23,7 @@ Fases do Projeto:
    * Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
    * Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
-3. Automatização de Testes de Interface:
+3. Automatização de Testes de Interface: # (Pablo)
    * Utilizar a ferramenta Selenium para criar testes automatizados de interface (UI).
    * Definir cenários de teste para verificar o funcionamento correto da interface (ex: login, registro de atrasos, visualização de relatórios, etc.).
    * Integrar os testes automatizados no pipeline CI/CD do Azure DevOps.
