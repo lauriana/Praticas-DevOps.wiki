@@ -7,19 +7,18 @@ Este estudo demonstra como automatizar o pipeline de CI/CD utilizando o Azure De
 Áreas ou disciplinas envolvidas:
 
 1. Gestão de TI: Gerenciamento dos recursos e processos de TI para garantir a entrega eficiente do projeto.
-2. Engenharia de Software: Melhorias no desenvolvimento da aplicação em PHP e integração dos testes automatizados, incluindo testes de unidade e interface.
-3. Testes de Software: Implementação de testes automatizados de interface para verificar a usabilidade e funcionalidade da aplicação.
-4. Infraestrutura e Automação (DevOps): Implementação do pipeline CI/CD no Azure DevOps e configuração de ambientes de deploy automatizados.
-5. Segurança da Informação (DevSecOps): Garantir a segurança do ciclo de vida do desenvolvimento.
-6. Governança de TI: Alinhamento do projeto com as boas práticas de governança e conformidade.
+2. Testes de Software: Implementação de testes automatizados de interface para verificar a usabilidade e funcionalidade da aplicação.
+3. Infraestrutura e Automação (DevOps): Implementação do pipeline CI/CD no Azure DevOps e configuração de ambientes de deploy automatizados.
+4. Segurança da Informação (DevSecOps): Garantir a segurança do ciclo de vida do desenvolvimento.
+5. Governança de TI: Alinhamento do projeto com as boas práticas de governança e conformidade.
 
 Fases do Projeto:
 
-1. Planejamento e Análise de Requisitos:
+1. Planejamento:
    * Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
    * Definir as ferramentas e frameworks de testes de interface a serem utilizados.
-	
-2. Desenvolvimento da Aplicação PHP: (Aline)
+
+2. Desenvolvimento da aplicação PHP: **(Aline/Lucas)**
    * Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
    * Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
