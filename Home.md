@@ -6,35 +6,35 @@ Este estudo automatizará o pipeline de CI/CD utilizando o Azure DevOps, integra
 
 Disciplinas Envolvidas:
 
-	1.	Gestão de TI: Gerenciamento dos recursos e processos de TI para garantir a entrega eficiente do projeto.
-	2.	Engenharia de Software: Melhorias no desenvolvimento da aplicação em PHP e integração dos testes automatizados, incluindo testes de unidade e interface.
-	3.	Testes de Software: Implementação de testes automatizados de interface para verificar a usabilidade e funcionalidade da aplicação.
-	4.	Infraestrutura e Automação (DevOps): Implementação do pipeline CI/CD no Azure DevOps e configuração de ambientes de deploy automatizados.
-	5.	Segurança da Informação (DevSecOps): Garantir a segurança do ciclo de vida do desenvolvimento.
-	6.	Governança de TI: Alinhamento do projeto com as boas práticas de governança e conformidade.
+1. Gestão de TI: Gerenciamento dos recursos e processos de TI para garantir a entrega eficiente do projeto.
+2. Engenharia de Software: Melhorias no desenvolvimento da aplicação em PHP e integração dos testes automatizados, incluindo testes de unidade e interface.
+3. Testes de Software: Implementação de testes automatizados de interface para verificar a usabilidade e funcionalidade da aplicação.
+4. Infraestrutura e Automação (DevOps): Implementação do pipeline CI/CD no Azure DevOps e configuração de ambientes de deploy automatizados.
+5. Segurança da Informação (DevSecOps): Garantir a segurança do ciclo de vida do desenvolvimento.
+6. Governança de TI: Alinhamento do projeto com as boas práticas de governança e conformidade.
 
 Fases do Projeto:
 
-1.	Planejamento e Análise de Requisitos:
-	•	Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
-	•	Definir as ferramentas e frameworks de testes de interface a serem utilizados.
+1. Planejamento e Análise de Requisitos:
+   • Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
+   • Definir as ferramentas e frameworks de testes de interface a serem utilizados.
 	
-2.      Desenvolvimento da Aplicação PHP:
-•	Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
-•	Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
+2. Desenvolvimento da Aplicação PHP:
+   • Adicionar testes unitários e de integração para garantir que os módulos do sistema estejam funcionando corretamente.
+   • Garantir a integração contínua (CI) para executar testes de unidade automaticamente.
 
-3.	Automatização de Testes de Interface:
-	•	Utilizar a ferramenta Selenium para criar testes automatizados de interface (UI).
-	•	Definir cenários de teste para verificar o funcionamento correto da interface (ex: login, registro de atrasos, visualização de relatórios, etc.).
-	•	Integrar os testes automatizados no pipeline CI/CD do Azure DevOps.
-	•	Configurar pipelines para que os testes de interface sejam executados automaticamente após cada build ou integração de código no repositório GitHub.
-	•	Criar testes funcionais e de usabilidade que simulam interações dos usuários, como a navegação pelos menus e o preenchimento de formulários.
+3. Automatização de Testes de Interface:
+   • Utilizar a ferramenta Selenium para criar testes automatizados de interface (UI).
+   • Definir cenários de teste para verificar o funcionamento correto da interface (ex: login, registro de atrasos, visualização de relatórios, etc.).
+   • Integrar os testes automatizados no pipeline CI/CD do Azure DevOps.
+   • Configurar pipelines para que os testes de interface sejam executados automaticamente após cada build ou integração de código no repositório GitHub.
+   • Criar testes funcionais e de usabilidade que simulam interações dos usuários, como a navegação pelos menus e o preenchimento de formulários.
 	
-4.	Configuração do Pipeline CI/CD no Azure DevOps:
-	•	Configurar pipelines para execução de builds automáticos da aplicação PHP.
-	•	Executar testes de unidade e integração a cada commit no GitHub.
-	•	Configurar o Azure DevOps para executar testes automatizados de interface.
-	•	Automatizar o deploy da aplicação PHP em ambientes de desenvolvimento, teste e produção.
+4. Configuração do Pipeline CI/CD no Azure DevOps:
+   • Configurar pipelines para execução de builds automáticos da aplicação PHP.
+   • Executar testes de unidade e integração a cada commit no GitHub.
+   • Configurar o Azure DevOps para executar testes automatizados de interface.
+   • Automatizar o deploy da aplicação PHP em ambientes de desenvolvimento, teste e produção.
 
 5.	Segurança e DevSecOps:
 	•	Implementar varreduras automáticas de segurança no código e nas dependências da aplicação (ex: SonarQube).
