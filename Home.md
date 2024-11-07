@@ -14,7 +14,7 @@ Este estudo demonstra como automatizar o pipeline de CI/CD utilizando o Azure De
 
 Fases do Projeto:
 
-1. Planejamento:
+1. Planejamento:**(Todos)**
    * Estudar as funcionalidades da aplicação, como: registro e monitoramento de atrasos e liberações antecipadas dos estudantes; interface de visualização de relatórios; acesso restrito por perfis de usuários (admin, responsáveis, alunos).
    * Definir as ferramentas e frameworks de testes de interface a serem utilizados.
 
@@ -47,7 +47,7 @@ Fases do Projeto:
    * Gerenciar o projeto usando Kanban no Azure DevOps para organizar tarefas, sprints e releases.
    * Garantir conformidade com padrões de segurança e governança, como proteção de dados (GDPR ou LGPD, se aplicável)
 
-8. Documentação e Treinamento:
+8. Documentação e Treinamento:**(Todos)**
    * Documentar os cenários de testes automatizados de interface e os resultados gerados nos pipelines.
    * Oferecer treinamentos para a equipe de desenvolvimento e stakeholders sobre a automação de testes de interface e o uso do pipeline CI/CD.
 
