@@ -18,7 +18,7 @@ O Azure DevOps dá suporte a uma cultura colaborativa e um conjunto de processos
 
 Os seguintes serviços na nuvem estão disponíveis no Azure DevOps Services:
 
-[Azure Boards]: (https://github.com/lauriana/Praticas-DevOps/wiki/1.1-Azure-Boards)Entrega um conjunto de ferramentas Agile para dar apoio ao trabalho de planejamento e acompanhamento, aos defeitos de código e aos problemas de uso dos métodos Kanban e Scrum. 
+[Azure Boards]:(https://github.com/lauriana/Praticas-DevOps/wiki/1.1-Azure-Boards)Entrega um conjunto de ferramentas Agile para dar apoio ao trabalho de planejamento e acompanhamento, aos defeitos de código e aos problemas de uso dos métodos Kanban e Scrum. 
 
 Azure Repos: Fornece repositórios Git ou o Team Foundation Version Control (TFVC) para controle da fonte do seu código. 
 
