@@ -20,9 +20,9 @@ Os seguintes serviços na nuvem estão disponíveis no Azure DevOps Services:
 
 [Azure Boards](https://github.com/lauriana/Praticas-DevOps/wiki/1.1-Azure-Boards): Entrega um conjunto de ferramentas Agile para dar apoio ao trabalho de planejamento e acompanhamento, aos defeitos de código e aos problemas de uso dos métodos Kanban e Scrum. 
 
-Azure Repos: Fornece repositórios Git ou o Team Foundation Version Control (TFVC) para controle da fonte do seu código. 
+[Azure Repos](https://github.com/lauriana/Praticas-DevOps/wiki/1.2-Azure-Repos): Fornece repositórios Git ou o Team Foundation Version Control (TFVC) para controle da fonte do seu código. 
 
-Azure Pipelines: Fornece serviços de compilação e lançamento para dar suporte à integração contínua e à distribuição de seus aplicativos. 
+[Azure Pipelines](: Fornece serviços de compilação e lançamento para dar suporte à integração contínua e à distribuição de seus aplicativos. 
 
 Azure Test Plans: Fornece várias ferramentas para testar seus aplicativos, incluindo testes manuais/exploratórios e testes contínuos. 
 
