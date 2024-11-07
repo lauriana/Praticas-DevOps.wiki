@@ -28,13 +28,16 @@ Azure Test Plans: Fornece várias ferramentas para testar seus aplicativos, incl
 
 Azure Artifacts: Permite que as equipes compartilhem pacotes como o Maven, npm, NuGet e muitos outros de fontes públicas e privadas e integrem o compartilhamento de pacotes aos seus pipelines. 
 
-Para começar gratuitamente é necessário criar uma organização. 
+Para começar gratuitamente é necessário criar uma organização. Em seguida, carregar o código para compartilhar ou controlar o código-fonte. 
 
-Em seguida, carregar seu código para compartilhar ou controlar o código-fonte. Comece a acompanhar seu trabalho usando Scrum, Kanban ou uma combinação de métodos.
+Na sequencia é possível começar a acompanhar o trabalho usando Scrum, Kanban ou uma combinação de métodos. A configuração de um Pipeline CI com tarefas de build, testes unitários e integração contínua. Configuração do Pipeline de CD com tarefas de deploy. Automatização de builds e deploys com base em eventos específicos. 
+ 
 
 Consulte para obter mais informações sobre Azure Boards. 
 
-Acesse para mais informações sobre Azure Repos. Visão geral da integração do Azure DevOps e do GitHub.
+Acesse para mais informações sobre Azure Repos. 
+
+Visão geral da integração do Azure DevOps e do GitHub.
 
 Acesse para obter mais informações sobre o Azure Pipelines. 
 
