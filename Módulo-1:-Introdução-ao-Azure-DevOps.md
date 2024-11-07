@@ -28,10 +28,6 @@ Os seguintes serviços na nuvem estão disponíveis no Azure DevOps Services:
 
 [Azure Artifacts](https://github.com/lauriana/Praticas-DevOps/wiki/1.5-Azure-Artifacts): Permite que as equipes compartilhem pacotes como o Maven, npm, NuGet e muitos outros de fontes públicas e privadas e integrem o compartilhamento de pacotes aos seus pipelines. 
 
-Para começar gratuitamente é necessário criar uma organização. Em seguida, carregar o código para compartilhar ou controlar o código-fonte. 
+Para começar gratuitamente é necessário criar uma organização. Após, carregar o código para compartilhar ou controlar o código-fonte. Na sequencia é possível começar a acompanhar o trabalho usando Scrum, Kanban ou uma combinação de métodos. O próximo passo é realizar a configuração de um Pipeline CI com tarefas de build, testes unitários e integração contínua, seguido da configuração do Pipeline de CD com tarefas de deploy. Por fim, a automatização de builds e deploys com base em eventos específicos. 
 
-Na sequencia é possível começar a acompanhar o trabalho usando Scrum, Kanban ou uma combinação de métodos. A configuração de um Pipeline CI com tarefas de build, testes unitários e integração contínua. Configuração do Pipeline de CD com tarefas de deploy. Automatização de builds e deploys com base em eventos específicos. 
  
-
-
-Visão geral da integração do Azure DevOps e do GitHub.
