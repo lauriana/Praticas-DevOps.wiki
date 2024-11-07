@@ -22,25 +22,16 @@ Os seguintes serviços na nuvem estão disponíveis no Azure DevOps Services:
 
 [Azure Repos](https://github.com/lauriana/Praticas-DevOps/wiki/1.2-Azure-Repos): Fornece repositórios Git ou o Team Foundation Version Control (TFVC) para controle da fonte do seu código. 
 
-[Azure Pipelines](: Fornece serviços de compilação e lançamento para dar suporte à integração contínua e à distribuição de seus aplicativos. 
+[Azure Pipelines](https://github.com/lauriana/Praticas-DevOps/wiki/1.5-Azure-Pipelines): Fornece serviços de compilação e lançamento para dar suporte à integração contínua e à distribuição de seus aplicativos. 
 
-Azure Test Plans: Fornece várias ferramentas para testar seus aplicativos, incluindo testes manuais/exploratórios e testes contínuos. 
+[Azure Test Plans](https://github.com/lauriana/Praticas-DevOps/wiki/1.5-Test-Plans): Fornece várias ferramentas para testar seus aplicativos, incluindo testes manuais/exploratórios e testes contínuos. 
 
-Azure Artifacts: Permite que as equipes compartilhem pacotes como o Maven, npm, NuGet e muitos outros de fontes públicas e privadas e integrem o compartilhamento de pacotes aos seus pipelines. 
+[Azure Artifacts](https://github.com/lauriana/Praticas-DevOps/wiki/1.5-Azure-Artifacts): Permite que as equipes compartilhem pacotes como o Maven, npm, NuGet e muitos outros de fontes públicas e privadas e integrem o compartilhamento de pacotes aos seus pipelines. 
 
 Para começar gratuitamente é necessário criar uma organização. Em seguida, carregar o código para compartilhar ou controlar o código-fonte. 
 
 Na sequencia é possível começar a acompanhar o trabalho usando Scrum, Kanban ou uma combinação de métodos. A configuração de um Pipeline CI com tarefas de build, testes unitários e integração contínua. Configuração do Pipeline de CD com tarefas de deploy. Automatização de builds e deploys com base em eventos específicos. 
  
 
-Consulte para obter mais informações sobre Azure Boards. 
-
-Acesse para mais informações sobre Azure Repos. 
 
 Visão geral da integração do Azure DevOps e do GitHub.
-
-Acesse para obter mais informações sobre o Azure Pipelines. 
-
-Acesse para obter mais informações sobre os Planos de Teste do Azure.
-
-Consulte Visão geral do Azure Artifacts.
