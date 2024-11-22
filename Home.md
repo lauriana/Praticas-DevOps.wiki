@@ -2,7 +2,9 @@ Bem Vindos ao Projeto de Extensão **Implementação de Praticas DevOps: uma jor
 
 A aplicação escolhida para ser objeto deste estudo é uma ferramenta em PHP de controle de atrasos e liberações antecipadas de estudantes, em desenvolvimento como trabalho de conclusão de curso do ensino médio integrado em informática do IFPR Pinhais, pelos alunos Lucas Garzuze Cordeiro, Pietro F. A. Sotile e Victor Marcharete, no ano de 2024.
 
-Este estudo demonstra como automatizar o pipeline de CI/CD utilizando o Azure DevOps, integrando testes automatizados de interface com o objetivo de garantir a qualidade da aplicação web desenvolvida em PHP. O repositório do código esta no GitHub [SEPAIS](https://github.com/lauriana/SEPAIS): ferramenta de comunicação escolar abrangente.
+Este estudo demonstra como automatizar o pipeline de CI/CD utilizando o Azure DevOps, integrando testes automatizados de interface com o objetivo de garantir a qualidade da aplicação web desenvolvida em PHP. O repositório do código esta no GitHub [SEPAIS](https://github.com/lauriana/SEPAIS): ferramenta de comunicação escolar abrangente. 
+
+Link de vídeos com funcionalidades do SEPAIS: https://drive.google.com/drive/folders/1pZipr55sAaw8MP0AVl1L6Y1mdCBWfYNQ
 
 Áreas ou disciplinas envolvidas:
 
